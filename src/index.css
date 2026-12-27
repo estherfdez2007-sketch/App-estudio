@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-gray-100 text-gray-900}
+input,select,button{@apply rounded-lg border border-gray-300 bg-white px-2 py-1}
+.card{@apply my-3 rounded-2xl bg-white p-3}
