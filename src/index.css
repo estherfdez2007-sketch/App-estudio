@@ -1,4 +1,21 @@
-@tailwind base;@tailwind components;@tailwind utilities;
-body{@apply bg-gray-100 text-gray-900}
-input,select,button{@apply rounded-lg border border-gray-300 bg-white px-2 py-1}
-.card{@apply my-3 rounded-2xl bg-white p-3}
+:root,
+:root[data-theme="dark"] {
+  --bg-app: #0b1020;
+  --bg-card: #131b31;
+  --border-card: #243154;
+  --text-app: #eef2ff;
+}
+
+:root[data-theme="light"] {
+  --bg-app: #f6f7fb;
+  --bg-card: #ffffff;
+  --border-card: #e2e8f0;
+  --text-app: #0f172a;
+}
+
+:root[data-accent="blue"] { --accent: #2563eb; }
+:root[data-accent="pink"] { --accent: #ec4899; }
+:root[data-accent="red"] { --accent: #ef4444; }
+:root[data-accent="yellow"] { --accent: #eab308; }
+:root[data-accent="white"] { --accent: #cbd5e1; }
+:root[data-accent="gray"] { --accent: #64748b; }
